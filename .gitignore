@@ -1,0 +1,75 @@
+# Build artifacts
+bin/
+obj/
+*.o
+*.a
+*.so
+*.dylib
+
+# Executables
+minishell
+test_minishell
+test_parser
+test_executor
+*.exe
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.vim/
+tags
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Test and coverage files
+*.gcda
+*.gcno
+coverage/
+.coverage
+.pytest_cache/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dependencies
+.deps/
+vendor/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Local configuration
+*.local
+.env
+.env.local
+
+# Documentation build files
+docs/_build/
+site/
+
+# Clang tools
+.clang-format
+
+# Output redirection test files (from testing)
+/tmp/
+test_output.txt
+test_redir.txt
+input_test.txt
+minishell_test.txt
